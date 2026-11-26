@@ -71,8 +71,8 @@ if not voice:
     json.dump(infos, open(f'{out}/essais/voix.json', 'w'), ensure_ascii=False, indent=1)
 else:
     for i, l in enumerate(lines):
-        prev = lines[i - 1]['texte'] if i else ''
-        nxt = lines[i + 1]['texte'] if i + 1 < len(lines) else ''
+        prev = lines[i - 1]['texte'] if i and not data.get('sans_contexte') else ''
+        nxt = lines[i + 1]['texte'] if i + 1 < len(lines) and not data.get('sans_contexte') else ''
         if l.get('horodatage'):
             audio, al = tts_horodate(voice, l['texte'], prev, nxt)
             open(f"{out}/{l['id']}.mp3", 'wb').write(audio)
