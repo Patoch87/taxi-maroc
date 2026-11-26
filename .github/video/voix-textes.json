@@ -4,64 +4,24 @@
  "sans_contexte": true,
  "lignes": [
   {
-   "id": "A_HOOK",
-   "texte": "Un écran dans chaque taxi. Une application pour chaque trajet. Et un pays tout entier qui rayonne."
+   "id": "F_REVEIL",
+   "texte": "Cinq heures quarante-cinq. Fatima se lève, comme chaque matin. Elle fait le ménage dans une famille du Maârif, à une heure de chez elle."
   },
   {
-   "id": "A_CONSTAT",
-   "texte": "Au Maroc, plus de soixante-dix mille taxis roulent chaque jour. Pourtant, trop de kilomètres à vide, des prix négociés, des visiteurs inquiets, et des applications qui font rouler des voitures de particuliers. Et dans l'habitacle, aucun média ne parle à ces millions de passagers."
+   "id": "F_VOCAL",
+   "texte": "À la gare, pas besoin d'application : elle envoie un simple message vocal sur WhatsApp, en darija."
   },
   {
-   "id": "A_AXES",
-   "texte": "Bab Taxi avance sur deux axes qui se renforcent. D'abord, une régie d'écrans publicitaires embarqués et géolocalisés, dès avril 2027. Puis l'application Bab Taxi, pour les chauffeurs, les passagers et les visiteurs, lancée en janvier 2028."
+   "id": "F_ACCEPTE",
+   "texte": "Bab Taxi lui répond aussitôt : le prix en partagé, connu d'avance, puis Hamid, taxi numéro 2417, à quatre cents mètres."
   },
   {
-   "id": "A_ECRAN_IA",
-   "texte": "Dans chaque taxi partenaire, un écran est fixé à l'appuie-tête, face au passager, pendant tout le trajet."
+   "id": "F_ARRIVEE",
+   "texte": "Fatima arrive à l'heure, sans négocier, et sa fille a suivi tout le trajet sur son téléphone."
   },
   {
-   "id": "A_GEO",
-   "texte": "Sa force, c'est la géolocalisation. L'écran sait où roule le taxi, et diffuse la bonne annonce au bon endroit : un café sur la corniche, une boutique d'artisanat à Maârif, un riad pour dîner ce soir. Chaque annonce porte un QR code."
-  },
-  {
-   "id": "A_MAROC_ECRAN",
-   "texte": "Entre deux annonces, l'écran devient une vitrine du Maroc : Chefchaouen, Merzouga, Marrakech. Chaque jour, des milliers de visiteurs découvrent le pays, depuis la banquette d'un taxi."
-  },
-  {
-   "id": "A_QR",
-   "texte": "Le passager scanne, gagne des points et des cadeaux offerts par les partenaires. Avec son accord, il rejoint ensuite l'application. Les écrans préparent ainsi le lancement de l'appli."
-  },
-  {
-   "id": "A_ANNONCEURS",
-   "texte": "Pour les annonceurs, c'est un média nouveau : ciblage par quartier et par heure, preuve de diffusion géolocalisée, scans mesurés, et une audience attentive pendant tout le trajet."
-  },
-  {
-   "id": "A_HAMID",
-   "texte": "Voici Hamid, chauffeur depuis vingt ans. Son taxi est récent, propre et soigné."
-  },
-  {
-   "id": "A_CHAUF_GAINS",
-   "texte": "Pour le chauffeur, tout s'additionne : un revenu fixe chaque mois pour l'écran, le prix du compteur qui lui revient en entier, plus de courses sur sa route, et une prime qualité à la fin du mois."
-  },
-  {
-   "id": "A_RAYON",
-   "texte": "Pour le Maroc, l'enjeu dépasse le taxi. Un accueil digne d'une grande destination, des taxis récents et des chauffeurs vérifiés, des artisans, des restaurants et des lieux mis en avant sur chaque trajet, et un pays prêt à recevoir le monde en 2030."
-  },
-  {
-   "id": "A_SYNERGIE",
-   "texte": "Les deux axes se renforcent. Les écrans génèrent des revenus dès 2027 et font connaître la marque. Les QR codes recrutent les futurs utilisateurs. Et l'application remplit les taxis, donc l'audience des écrans."
-  },
-  {
-   "id": "A_ROUTE",
-   "texte": "La feuille de route est claire : démarrage en janvier 2027, premiers écrans à Casablanca en avril, pilote de l'application en novembre, lancement commercial en janvier 2028, puis les six villes hôtes avant la Coupe du monde 2030."
-  },
-  {
-   "id": "A_PRET",
-   "texte": "Et le projet est déjà concret : l'application passager, l'application chauffeur, la console de pilotage et la commande par WhatsApp fonctionnent en test. Les fournisseurs d'écrans sont identifiés."
-  },
-  {
-   "id": "A_FIN",
-   "texte": "Bab Taxi. Des écrans et une application, pour les chauffeurs, pour les passagers, et pour le Maroc. Construisons ensemble le taxi marocain de demain."
+   "id": "F_SOIR",
+   "texte": "Le soir, Fatima rentre chez elle, l'esprit tranquille. Et Hamid retrouve les siens."
   }
  ]
 }
