@@ -4,24 +4,28 @@
  "sans_contexte": true,
  "lignes": [
   {
-   "id": "F_REVEIL",
-   "texte": "Cinq heures quarante-cinq. Fatima se lève, comme chaque matin. Elle fait le ménage dans une famille du Maârif, à une heure de chez elle."
+   "id": "PR_LOGO",
+   "texte": "Bab Taxi. La porte vers un taxi plus juste."
   },
   {
-   "id": "F_VOCAL",
-   "texte": "À la gare, pas besoin d'application : elle envoie un simple message vocal sur WhatsApp, en darija."
+   "id": "PR_APPLI",
+   "texte": "L'application, elle, permet de commander à la voix ou par WhatsApp, même en darija, avec un prix connu d'avance et un chauffeur vérifié."
   },
   {
-   "id": "F_ACCEPTE",
-   "texte": "Bab Taxi lui répond aussitôt : le prix en partagé, connu d'avance, puis Hamid, taxi numéro 2417, à quatre cents mètres."
+   "id": "PR_ETAPE1",
+   "texte": "Le déploiement commence par les écrans, à Casablanca dès 2027 : des revenus et des annonceurs avant même l'application."
   },
   {
-   "id": "F_ARRIVEE",
-   "texte": "Fatima arrive à l'heure, sans négocier, et sa fille a suivi tout le trajet sur son téléphone."
+   "id": "PR_CHAUFFEURS",
+   "texte": "En parallèle, des ambassadeurs recrutent les chauffeurs sur le terrain. Chacun est formé et vérifié."
   },
   {
-   "id": "F_SOIR",
-   "texte": "Le soir, Fatima rentre chez elle, l'esprit tranquille. Et Hamid retrouve les siens."
+   "id": "PR_ETAPE3",
+   "texte": "Puis l'application : un pilote en novembre 2027, et le lancement en janvier 2028."
+  },
+  {
+   "id": "PR_VILLES2030",
+   "texte": "Ensuite, ville par ville, jusqu'aux six villes hôtes de la Coupe du monde, avant 2030."
   }
  ]
 }
