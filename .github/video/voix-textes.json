@@ -4,28 +4,108 @@
  "sans_contexte": true,
  "lignes": [
   {
-   "id": "PR_LOGO",
+   "id": "T_HOOK",
+   "texte": "Trois vies. Un taxi. Et un Maroc qui rayonne. Voici l'histoire d'une journée avec Bab Taxi."
+  },
+  {
+   "id": "T_CASA",
+   "texte": "Casablanca, à l'aube. Des milliers de taxis prennent la route."
+  },
+  {
+   "id": "T_LOGO",
    "texte": "Bab Taxi. La porte vers un taxi plus juste."
   },
   {
-   "id": "PR_APPLI",
-   "texte": "L'application, elle, permet de commander à la voix ou par WhatsApp, même en darija, avec un prix connu d'avance et un chauffeur vérifié."
+   "id": "T_F_REVEIL",
+   "texte": "Cinq heures quarante-cinq. Fatima se lève, comme chaque matin. Elle fait le ménage dans une famille du Maârif, de l'autre côté de la ville."
   },
   {
-   "id": "PR_ETAPE1",
-   "texte": "Le déploiement commence par les écrans, à Casablanca dès 2027 : des revenus et des annonceurs avant même l'application."
+   "id": "T_F_VOCAL",
+   "texte": "Avant de partir, pas besoin d'application : depuis chez elle, un simple message vocal sur WhatsApp, en darija."
   },
   {
-   "id": "PR_CHAUFFEURS",
-   "texte": "En parallèle, des ambassadeurs recrutent les chauffeurs sur le terrain. Chacun est formé et vérifié."
+   "id": "T_F_ACCEPTE",
+   "texte": "Bab Taxi répond aussitôt : le prix en partagé, connu d'avance, puis Hamid, taxi numéro 2417, à quatre cents mètres."
   },
   {
-   "id": "PR_ETAPE3",
-   "texte": "Puis l'application : un pilote en novembre 2027, et le lancement en janvier 2028."
+   "id": "T_H_INTRO",
+   "texte": "Hamid est chauffeur depuis vingt ans. Avec Bab Taxi, son taxi récent et soigné ne roule plus à vide."
   },
   {
-   "id": "PR_VILLES2030",
-   "texte": "Ensuite, ville par ville, jusqu'aux six villes hôtes de la Coupe du monde, avant 2030."
+   "id": "T_H_DEMANDE",
+   "texte": "La demande de Fatima arrive sur sa route. Il accepte d'un geste : la course est pour lui."
+  },
+  {
+   "id": "T_H_COMPTEUR",
+   "texte": "C'est lui qui démarre la course, et le prix du compteur lui revient en entier. Zéro commission."
+  },
+  {
+   "id": "T_ECRAN",
+   "texte": "Dans le taxi, un écran est fixé à l'appuie-tête, face aux passagers."
+  },
+  {
+   "id": "T_GEO",
+   "texte": "L'annonce suit le taxi : un café sur la corniche, une boutique d'artisanat à Maârif, un riad pour dîner. Fatima scanne le QR code et gagne un cadeau."
+  },
+  {
+   "id": "T_H_GAINS",
+   "texte": "Pour Hamid, tout s'additionne : un revenu fixe pour l'écran, plus de courses, moins de kilomètres à vide, et une prime qualité chaque mois."
+  },
+  {
+   "id": "T_F_ARRIVEE",
+   "texte": "Fatima arrive à l'heure, sans négocier. Sa fille a suivi tout le trajet sur son téléphone."
+  },
+  {
+   "id": "T_G_ARRIVEE",
+   "texte": "Onze heures vingt. Georgia atterrit à Casablanca. Américaine, elle découvre le Maroc pour la première fois."
+  },
+  {
+   "id": "T_G_LANGUE",
+   "texte": "Son application parle anglais. Elle choisit sa destination : pas besoin de parler la langue du chauffeur."
+  },
+  {
+   "id": "T_G_PRIX",
+   "texte": "Le prix s'affiche avant de monter, au tarif officiel. Fini les mauvaises surprises pour les visiteurs."
+  },
+  {
+   "id": "T_G_ACCUEIL",
+   "texte": "Un grand taxi blanc l'attend : chauffeur vérifié, casier judiciaire contrôlé, noté par ses passagers."
+  },
+  {
+   "id": "T_G_ECRAN",
+   "texte": "Sur la route, l'écran lui fait découvrir le pays : Chefchaouen, Merzouga, Marrakech. Le Maroc se raconte, dans chaque taxi."
+  },
+  {
+   "id": "T_G_ADRESSES",
+   "texte": "En chemin, les bonnes adresses : un restaurant, un artisan, un riad. Chaque visite fait vivre l'économie locale."
+  },
+  {
+   "id": "T_G_SOIR",
+   "texte": "Le soir, sur la terrasse de son riad, Georgia appelle ses amis : « Le Maroc ? Il faut venir. Tout est simple, et tout le monde est accueillant. »"
+  },
+  {
+   "id": "T_VILLES",
+   "texte": "De Casablanca à Tanger, de Fès à Agadir, Bab Taxi relie tous les taxis du Maroc : petits taxis des villes, et grands taxis entre elles."
+  },
+  {
+   "id": "T_MAROC",
+   "texte": "Au bout de cette journée, le grand gagnant, c'est le Maroc : une image moderne vue par le monde entier, des taxis plus sûrs, des revenus pour des milliers de chauffeurs, le tourisme et les artisans mis en avant, moins de pollution, et un pays prêt à accueillir le monde en 2030."
+  },
+  {
+   "id": "T_2030",
+   "texte": "En 2030, des millions de supporters découvriront le Maroc. Leur premier souvenir commencera souvent… dans un taxi."
+  },
+  {
+   "id": "T_SOIR",
+   "texte": "Le soir, Fatima rentre chez elle l'esprit tranquille. Hamid retrouve les siens. Et Georgia, elle, a déjà envie de revenir."
+  },
+  {
+   "id": "T_AXES",
+   "texte": "Derrière cette histoire, un projet en deux axes : des écrans embarqués géolocalisés dès avril 2027, puis l'application Bab Taxi en janvier 2028, avant les six villes hôtes de la Coupe du monde."
+  },
+  {
+   "id": "T_FIN",
+   "texte": "Bab Taxi. Pour Fatima, pour Hamid, pour Georgia… et pour le Maroc. Construisons ensemble le taxi marocain de demain."
   }
  ]
 }
