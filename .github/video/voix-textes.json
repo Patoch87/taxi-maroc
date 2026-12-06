@@ -1,111 +1,111 @@
 {
- "voice_id": "A9ATTqUUQ6GHu0coCz8t",
- "modele": "eleven_v3",
+ "voice_id": "JBFqnCBsd6RMkjVDRZzb",
+ "modele": "eleven_multilingual_v2",
  "sans_contexte": true,
  "lignes": [
   {
    "id": "T_HOOK",
-   "texte": "تلت حكايات. طاكسي واحد. ومغرب كيلمع. هادي حكاية نهار واحد مع باب طاكسي."
+   "texte": "Three lives. One taxi. And a Morocco that shines. This is the story of one day with Bab Taxi."
   },
   {
    "id": "T_CASA",
-   "texte": "كازا مع الفجر. آلاف الطاكسيات كيخرجو للطريق."
+   "texte": "Casablanca at dawn. Thousands of taxis hit the road."
   },
   {
    "id": "T_LOGO",
-   "texte": "باب طاكسي. الباب لطاكسي عادل."
+   "texte": "Bab Taxi. The door to a fairer taxi."
   },
   {
    "id": "T_F_REVEIL",
-   "texte": "الستة غير ربع. فاطمة كتنوض، بحال كل صباح. كتخدم فالتنضيف عند واحد العائلة فالمعاريف، فالجهة الأخرى ديال المدينة."
+   "texte": "Five forty-five. Fatima gets up, like every morning. She cleans for a family in Maarif, across the city."
   },
   {
    "id": "T_F_VOCAL",
-   "texte": "قبل ما تخرج، ما محتاجاش تطبيق: من دارها، ميساج صوتي فالواتساب، بالدارجة، وصافي."
+   "texte": "Before leaving home, no app needed: just a WhatsApp voice message, in Moroccan Arabic."
   },
   {
    "id": "T_F_ACCEPTE",
-   "texte": "باب طاكسي كيجاوب دغيا: الثمن ديال البارطاجي باين من قبل، ومن بعد حميد، طاكسي نمرة ألفين وربعمية وسبعطاش، على بعد ربعمية متر."
+   "texte": "Bab Taxi replies at once: the shared fare, known in advance, then Hamid, taxi number 2417, four hundred metres away."
   },
   {
    "id": "T_H_INTRO",
-   "texte": "حميد شيفور هادي عشرين عام. مع باب طاكسي، الطاكسي ديالو الجديد والنقي ما بقاش كيدور خاوي."
+   "texte": "Hamid has been driving a taxi for twenty years. With Bab Taxi, his recent, well-kept car no longer drives around empty."
   },
   {
    "id": "T_H_DEMANDE",
-   "texte": "الطلب ديال فاطمة كيبان ليه فطريقو. كيقبل بكليك وحدة: الكورسة ديالو."
+   "texte": "Fatima's request comes up on his route. One tap to accept: the ride is his."
   },
   {
    "id": "T_H_COMPTEUR",
-   "texte": "هو اللي كيبدا الكورسة، وثمن الكونتور كيبقى ليه كامل. بلا كوميسيون."
+   "texte": "He starts the ride himself, and the meter fare is all his. Zero commission."
   },
   {
    "id": "T_ECRAN",
-   "texte": "داخل الطاكسي، كاينة شاشة فالكرسي، قدّام الركاب."
+   "texte": "Inside, a screen is fixed to the headrest, facing the passengers."
   },
   {
    "id": "T_GEO",
-   "texte": "الإشهار كيتبع الطاكسي: قهوة فالكورنيش، حانوت ديال الصناعة التقليدية فالمعاريف، رياض للعشا. فاطمة كتسكاني الكود وكتربح هدية."
+   "texte": "The ad follows the taxi: a café on the corniche, a craft shop in Maarif, a riad for dinner. Fatima scans the QR code and wins a gift."
   },
   {
    "id": "T_H_GAINS",
-   "texte": "بالنسبة لحميد، كلشي كيتزاد: مدخول ثابت على الشاشة، كورسات كثر، كيلومترات خاوية قل، وبريم ديال الجودة كل شهر."
+   "texte": "For Hamid, it all adds up: a fixed income for the screen, more rides, fewer empty kilometres, and a quality bonus every month."
   },
   {
    "id": "T_F_ARRIVEE",
-   "texte": "فاطمة وصلات فالوقت، بلا مفاوضات. وبنتها تابعات الطريق كاملة فالتيليفون."
+   "texte": "Fatima arrives on time, no haggling. Her daughter followed the whole trip on her phone."
   },
   {
    "id": "T_G_ARRIVEE",
-   "texte": "الحضاش وعشرين دقيقة. جورجيا نزلات فكازا. أمريكية، وهادي أول مرة كتكتاشف المغرب."
+   "texte": "Eleven twenty. Georgia lands in Casablanca. An American, she is discovering Morocco for the very first time."
   },
   {
    "id": "T_G_LANGUE",
-   "texte": "التطبيق ديالها كيهضر بالنجليزية. كتختار فين غادية: ما محتاجاش تهضر بلغة الشيفور."
+   "texte": "Her app speaks English. She picks her destination: no need to speak the driver's language."
   },
   {
    "id": "T_G_PRIX",
-   "texte": "الثمن كيبان قبل ما تطلع، بالتعريفة الرسمية. صافي، ما بقاوش المفاجآت الخايبة للزوار."
+   "texte": "The fare shows before she gets in, at the official rate. No more bad surprises for visitors."
   },
   {
    "id": "T_G_ACCUEIL",
-   "texte": "ݣران طاكسي بيض كيتسناها: شيفور متحقق منو، السجل العدلي مراقب، ومنوّط من الكليان."
+   "texte": "A white grand taxi is waiting: a verified driver, criminal record checked, rated by his passengers."
   },
   {
    "id": "T_G_ECRAN",
-   "texte": "فالطريق، الشاشة كتعرّفها بالبلاد: شفشاون، مرزوكة، مراكش. المغرب كيحكي على راسو، فكل طاكسي."
+   "texte": "On the way, the screen shows her the country: Chefchaouen, Merzouga, Marrakech. Morocco tells its own story, in every taxi."
   },
   {
    "id": "T_G_ADRESSES",
-   "texte": "فالطريق، أحسن البلايص: ريسطو، صانع تقليدي، رياض. كل زيارة كتعاون الاقتصاد المحلي."
+   "texte": "Along the way, the best places: a restaurant, a craftsman, a riad. Every visit supports the local economy."
   },
   {
    "id": "T_G_SOIR",
-   "texte": "فالعشية، فالسطح ديال الرياض، جورجيا كتعيط لصحابها: المغرب؟ خاصكم تجيو. كلشي ساهل، والناس مرحبين."
+   "texte": "In the evening, on her riad's rooftop, Georgia calls her friends: “Morocco? You have to come. Everything is easy, and everyone is so welcoming.”"
   },
   {
    "id": "T_VILLES",
-   "texte": "من كازا لطنجة، ومن فاس لأكادير، باب طاكسي كيجمع ݣاع الطاكسيات ديال المغرب: البوتي طاكسي فالمدن، والݣران طاكسي بيناتهم."
+   "texte": "From Casablanca to Tangier, from Fez to Agadir, Bab Taxi connects every taxi in Morocco: petits taxis in the cities, grand taxis between them."
   },
   {
    "id": "T_MAROC",
-   "texte": "فالأخير ديال هاد النهار، الرابح الكبير هو المغرب: صورة عصرية كيشوفها العالم كامل، طاكسيات فيهم الأمان، مدخول لآلاف الشيفورات، السياحة والصناع التقليديين فالواجهة، تلوث قل، وبلاد واجدة تستقبل العالم فألفين وتلاتين."
+   "texte": "At the end of the day, the big winner is Morocco: a modern image seen by the whole world, safer taxis, income for thousands of drivers, tourism and craftspeople in the spotlight, less pollution, and a country ready to welcome the world in 2030."
   },
   {
    "id": "T_2030",
-   "texte": "ف ألفين وتلاتين، ملايين ديال المشجعين غادي يكتاشفو المغرب. والذكرى الأولى ديالهم غادي تبدا بزاف ديال المرات فطاكسي."
+   "texte": "In 2030, millions of fans will discover Morocco. Their first memory will often begin… in a taxi."
   },
   {
    "id": "T_SOIR",
-   "texte": "فالعشية، فاطمة رجعات لدارها مرتاحة. حميد رجع لولادو. وجورجيا، باغية ترجع للمغرب من دابا."
+   "texte": "In the evening, Fatima heads home with peace of mind. Hamid is back with his family. And Georgia already wants to come back."
   },
   {
    "id": "T_AXES",
-   "texte": "ورا هاد الحكاية، مشروع بجوج محاور: شاشات فالطاكسيات حسب البلاصة من أبريل ألفين وسبعة وعشرين، ومن بعد تطبيق باب طاكسي فيناير ألفين وتمنية وعشرين، قبل الستة ديال المدن اللي غادي تستقبل كاس العالم."
+   "texte": "Behind this story is a two-pillar project: geolocated in-taxi screens from April 2027, then the Bab Taxi app in January 2028, ahead of the six World Cup host cities."
   },
   {
    "id": "T_FIN",
-   "texte": "باب طاكسي. على قبل فاطمة، على قبل حميد، على قبل جورجيا… وعلى قبل المغرب. يالاه نبنيو مع بعض الطاكسي المغربي ديال الغد."
+   "texte": "Bab Taxi. For Fatima, for Hamid, for Georgia… and for Morocco. Let's build tomorrow's Moroccan taxi together."
   }
  ]
 }
