@@ -25,7 +25,8 @@ jobs:
           if [ -z "$ELEVENLABS_API_KEY" ]; then echo "Secret ELEVENLABS_API_KEY absent" | tee out/journal.txt; exit 1; fi
           export VOICE_ID=$(python3 -c "import json;print(json.load(open('.github/video/voix-textes.json')).get('voice_id',''))")
           set -o pipefail
-          python3 .github/video/voix.py .github/video/voix-textes.json out 2>&1 | tee out/journal.txt
+          S=voix.py; [ "$(python3 -c "import json;print(json.load(open('.github/video/voix-textes.json')).get('modele',''))")" = eleven_v3 ] && S=voix_darija.py
+          python3 .github/video/$S .github/video/voix-textes.json out 2>&1 | tee out/journal.txt
       - name: Publier sur la branche voix-off
         if: always()
         run: |
