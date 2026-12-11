@@ -5,7 +5,11 @@
  "lignes": [
   {
    "id": "IV_ECRAN_ECO",
-   "texte": "L'écran est fourni par le fabricant, qui se rémunère sur quinze pour cent des recettes : aucun achat pour Bab Taxi. Bab Taxi verse cent cinquante dirhams par mois au chauffeur, et offre aux passagers un wifi gratuit à bord, payé par Bab Taxi. Chaque écran est rentable dès qu'un tiers des espaces est vendu."
+   "texte": "Un écran coûte environ mille deux cents dirhams, posé. Bab Taxi verse cent cinquante dirhams par mois au chauffeur, et offre aux passagers un wifi gratuit à bord, payé par Bab Taxi. Chaque écran est rentable dès que la moitié des espaces publicitaires est vendue."
+  },
+  {
+   "id": "IV_CA",
+   "texte": "Dans notre scénario central, le chiffre d'affaires passe de quinze millions de dirhams en 2028 à cinquante-quatre millions en 2029, puis cent seize millions en 2030."
   },
   {
    "id": "IV_KPI2030",
@@ -13,11 +17,11 @@
   },
   {
    "id": "IV_BESOIN",
-   "texte": "Nous avons ramené le besoin de vingt-quatre à quinze millions de dirhams : les écrans sont fournis par le fabricant, et les offres de lancement sont mieux ciblées. Ces quinze millions arrivent en deux temps : dix en janvier 2027, cinq en décembre 2027."
+   "texte": "Nous avons ramené le besoin de vingt-quatre à dix-sept millions et demi de dirhams : des écrans posés plus progressivement, des offres de lancement mieux ciblées, et des frais généraux allégés. Ce financement arrive en deux temps : dix millions en janvier 2027, sept millions et demi en décembre 2027."
   },
   {
    "id": "IV_USAGE",
-   "texte": "En 2027 et 2028, Bab Taxi dépense trente millions de dirhams, dont dix-sept sont déjà couverts par les premiers revenus. Ces dépenses financent la technologie, les écrans et les chauffeurs, le terrain et la formation, le lancement, et les frais généraux. Les quinze millions couvrent le point bas, avec une marge de sécurité."
+   "texte": "En 2027 et 2028, Bab Taxi dépense trente millions de dirhams, dont quinze sont déjà couverts par les premiers revenus. Ces dépenses financent la technologie, les écrans et les chauffeurs, le terrain et la formation, le lancement, et les frais généraux. Le financement couvre le point bas, avec une marge de sécurité de quinze pour cent."
   }
  ]
 }
